@@ -35,10 +35,14 @@ function Square ({value , onSquareClick }) {
       status = 'next player: ' + (xIsNext ? 'X' : "O")
     }
     console.log(status)
+    
 
 
   return (
     <>
+     {/* <div>
+      <p>{status}</p>
+    </div> */}
     <div className="status">{status}</div>
       <div className="board-row">
         <Square value={squares[0]} onSquareClick={() => handleClick(0)} />
@@ -121,6 +125,8 @@ export default function Game() {
       </div>
       <div className="game-info">
         <ol>{moves}</ol>
+        
+
       </div>
     </div>
   );   
